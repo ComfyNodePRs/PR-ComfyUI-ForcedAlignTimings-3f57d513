@@ -1,0 +1,5 @@
+# torch + torchaudio are already present in comfy_v5.15c (torch 2.9 / cu128 / py3.12).
+# MMS_FA forced alignment lives in torchaudio.pipelines / torchaudio.functional.
+# uroman gives multilingual romanization (needed for good RU alignment).
+# If uroman is unavailable the node falls back to a builtin Cyrillic->Latin table.
+uroman>=1.3
